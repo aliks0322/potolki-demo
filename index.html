@@ -301,6 +301,8 @@
     .foot { transform: none; padding: var(--v-3) var(--v-gutter); gap: var(--v-1) var(--v-4); }
     .foot__more { display: none; }
   }
+  .foot__policy { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color .16s ease; }
+  .foot__policy:hover, .foot__policy:focus-visible { color: var(--v-accent); }
 </style>
 </head>
 <body>
@@ -571,6 +573,7 @@
             <span>{{компания}} · {{город}}</span>
             <span>{{юрлицо}} · ИНН {{ИНН}}</span>
             <span class="foot__more">Натяжные потолки: матовые, сатиновые, глянцевые, многоуровневые</span>
+            <a class="foot__policy" href="policy.html">Политика обработки персональных данных</a>
           </footer>
         </div>
       </div>
